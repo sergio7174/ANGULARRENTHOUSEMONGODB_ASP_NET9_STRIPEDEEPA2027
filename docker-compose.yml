@@ -1,0 +1,93 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: rentahouse-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodata:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  agent-py:
+    build:
+      context: ./agent-py
+      dockerfile: Dockerfile
+    container_name: rentahouse-agent-py
+    env_file:
+      - path: ./agent-py/.env
+        required: false
+    environment:
+      PORT: "8000"
+      MONGODB_URI: "mongodb://mongodb:27017/nexthouserent"
+      BACKEND_API_URL: "http://backend:4200"
+      AGENT_INTERNAL_API_KEY: "${AGENT_INTERNAL_API_KEY:-}"
+      LANGGRAPH_STRICT_MSGPACK: "true"
+    ports:
+      - "8000:8000"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend-dotnet9
+      dockerfile: Dockerfile
+      args:
+        EnableProjectDataOnBuild: "false"
+    container_name: rentahouse-backend
+    ports:
+      - "5000:5000"
+    env_file:
+      - path: ./.env
+        required: false
+      - path: ./backend-dotnet9/.env
+        required: false
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: "http://+:5000"
+      EnableProjectDataOnBuild: "false"
+      MONGODB_URI: "mongodb://mongodb:27017/nexthouserent"
+      DATABASE_URL: "mongodb://mongodb:27017/nexthouserent"
+      DATABASENAME: "${DATABASENAME:-nexthouserent}"
+      JWT_SECRET: "${JWT_SECRET:-}"
+      JWT_SECRETKEY: "${JWT_SECRETKEY:-}"
+      STRIPE_SECRET_KEY: "${STRIPE_SECRET_KEY:-}"
+      STRIPE_WEBHOOK_SECRET: "${STRIPE_WEBHOOK_SECRET:-}"
+      PYTHON_AGENT_URL: "http://agent-py:8000"
+      AGENT_INTERNAL_API_KEY: "${AGENT_INTERNAL_API_KEY:-}"
+      CLIENT_URL: "http://localhost:4200"
+      FRONTEND_URL: "http://localhost:4200"
+    volumes:
+      - dotnet_uploads:/app/uploads
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      agent-py:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend-angular:
+    build:
+      context: ./renthouseappsignals
+      dockerfile: Dockerfile
+    container_name: rentahouse-frontend-angular
+    ports:
+      - "4200:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  mongodata:
+  dotnet_uploads:

@@ -1,0 +1,6 @@
+@backend_dotnet9_HostAddress = http://localhost:5280
+
+GET {{backend_dotnet9_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

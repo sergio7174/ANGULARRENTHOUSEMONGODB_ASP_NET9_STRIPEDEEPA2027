@@ -1,0 +1,144 @@
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\appsettings.Development.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\appsettings.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.staticwebassets.endpoints.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.exe
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.deps.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.runtimeconfig.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.pdb
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\BCrypt-Net-Next.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\DnsClient.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Microsoft.Bcl.Cryptography.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\MongoDB.Bson.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\MongoDB.Driver.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\SharpCompress.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Snappier.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\Stripe.net.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\bin\Debug\net9.0\ZstdSharp.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.csproj.AssemblyReference.cache
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.GeneratedMSBuildEditorConfig.editorconfig
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.AssemblyInfoInputs.cache
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.AssemblyInfo.cs
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.csproj.CoreCompileInputs.cache
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.MvcApplicationPartsAssemblyInfo.cs
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.MvcApplicationPartsAssemblyInfo.cache
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\scopedcss\bundle\backend-dotnet9.styles.css
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\staticwebassets.build.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\staticwebassets.development.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-.AEB69E5D.Up2Date
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\refint\backend-dotnet9.dll
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.pdb
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.genruntimeconfig.cache
+D:\NEXTJS NOV 2026\nexthouserentingDeepASNETCORE9MONGODB\backend-dotnet9\obj\Debug\net9.0\ref\backend-dotnet9.dll
+C:\Users\Sergio Moncada\.copilot\session-state\d33bb31b-48d4-4b43-a5cb-27b34b2062b3\files\backend-build\appsettings.Development.json
+C:\Users\Sergio Moncada\.copilot\session-state\d33bb31b-48d4-4b43-a5cb-27b34b2062b3\files\backend-build\appsettings.json
+C:\Users\Sergio Moncada\.copilot\session-state\d33bb31b-48d4-4b43-a5cb-27b34b2062b3\files\backend-build\backend-dotnet9.staticwebassets.endpoints.json
+C:\Users\Sergio Moncada\.copilot\session-state\d33bb31b-48d4-4b43-a5cb-27b34b2062b3\files\backend-build\backend-dotnet9.deps.json
+C:\Users\Sergio Moncada\.copilot\session-state\d33bb31b-48d4-4b43-a5cb-27b34b2062b3\files\backend-build\backend-dotnet9.runtimeconfig.json
+C:\Users\Sergio Moncada\.copilot\session-state\d33bb31b-48d4-4b43-a5cb-27b34b2062b3\files\backend-build\backend-dotnet9.dll
+C:\Users\Sergio Moncada\.copilot\session-state\d33bb31b-48d4-4b43-a5cb-27b34b2062b3\files\backend-build\backend-dotnet9.pdb
+C:\Users\Sergio Moncada\AppData\Local\Temp\nexthouse-owner-endpoint-build\appsettings.Development.json
+C:\Users\Sergio Moncada\AppData\Local\Temp\nexthouse-owner-endpoint-build\appsettings.json
+C:\Users\Sergio Moncada\AppData\Local\Temp\nexthouse-owner-endpoint-build\backend-dotnet9.staticwebassets.endpoints.json
+C:\Users\Sergio Moncada\AppData\Local\Temp\nexthouse-owner-endpoint-build\backend-dotnet9.deps.json
+C:\Users\Sergio Moncada\AppData\Local\Temp\nexthouse-owner-endpoint-build\backend-dotnet9.runtimeconfig.json
+C:\Users\Sergio Moncada\AppData\Local\Temp\nexthouse-owner-endpoint-build\backend-dotnet9.dll
+C:\Users\Sergio Moncada\AppData\Local\Temp\nexthouse-owner-endpoint-build\backend-dotnet9.pdb
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\appsettings.Development.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\appsettings.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.staticwebassets.endpoints.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.exe
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.deps.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.runtimeconfig.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\backend-dotnet9.pdb
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\BCrypt-Net-Next.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\DnsClient.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.Bcl.Cryptography.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\MongoDB.Bson.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\MongoDB.Driver.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\SharpCompress.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Snappier.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Stripe.net.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\ZstdSharp.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.csproj.AssemblyReference.cache
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.GeneratedMSBuildEditorConfig.editorconfig
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.AssemblyInfoInputs.cache
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.AssemblyInfo.cs
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.csproj.CoreCompileInputs.cache
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.MvcApplicationPartsAssemblyInfo.cs
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.MvcApplicationPartsAssemblyInfo.cache
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\scopedcss\bundle\backend-dotnet9.styles.css
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\staticwebassets.build.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\staticwebassets.development.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-.AEB69E5D.Up2Date
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\refint\backend-dotnet9.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.pdb
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\backend-dotnet9.genruntimeconfig.cache
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\obj\Debug\net9.0\ref\backend-dotnet9.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\appsettings.Development.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\appsettings.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\backend-dotnet9.staticwebassets.endpoints.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\backend-dotnet9.deps.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\backend-dotnet9.runtimeconfig.json
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\backend-dotnet9.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\backend-dotnet9.pdb
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\BCrypt-Net-Next.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\DnsClient.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.AspNetCore.OpenApi.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.Bcl.Cryptography.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.IdentityModel.Abstractions.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.IdentityModel.Logging.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.IdentityModel.Protocols.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.IdentityModel.Tokens.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Microsoft.OpenApi.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\MongoDB.Bson.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\MongoDB.Driver.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Newtonsoft.Json.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\SharpCompress.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Snappier.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\Stripe.net.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\System.Configuration.ConfigurationManager.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\System.IdentityModel.Tokens.Jwt.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\System.Security.Cryptography.ProtectedData.dll
+D:\ANGULAR 2027\ANGULARRENTHOUSEMONGODBNET9STRIPEDEEPA2027\backend-dotnet9\bin\verify\ZstdSharp.dll
